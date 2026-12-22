@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Massi 👋</h1>
 
 <p align="center">
-<b>Finance at Durham</b> · Equity Research Team Leader at Cistron Systematic</b> · <b>M&A & Strategy at John Cockerill</b>
+<b>Finance at Durham</b> · <b>Equity Research Team Leader at Cistron Systematic</b> · <b>M&A & Strategy at John Cockerill</b>
 </p>
 
 <p align="center">
