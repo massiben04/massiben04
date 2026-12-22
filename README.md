@@ -18,7 +18,6 @@ I study how markets move, from M&A in the energy sector to equity research in he
 
 ## At Cistron Systematic
 
-## Equity Research Team Leader at Cistron Systematic
 I lead a team of equity researchers covering healthcare companies at [Cistron Systematic](https://cistronsystematic.com/), a quantitative research firm. We apply probability theory to clinical development to find which therapies "hold". Cistron has three research areas: Equity Research, Quantitative Research and Clinical Evidence Research. Every estimate is recorded before the outcome is known, then scored afterwards.
 Follow the research on the [Cistron Systematic newsletter](https://www.linkedin.com/newsletters/7475571553334853632/).
 
