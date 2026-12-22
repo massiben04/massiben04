@@ -1,4 +1,4 @@
-<p align="center"># Hi, I'm Massi 👋
+# Hi, I'm Massi 👋
 
 **Finance at Durham · Equity Research Team Leader at Cistron Systematic · M&A and Strategy at John Cockerill**
 
