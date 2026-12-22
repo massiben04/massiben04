@@ -1,10 +1,14 @@
+<div align="center">
+
 # Hi, I'm Massi 👋
 
 **Finance at Durham · Equity Research Team Leader at Cistron Systematic · M&A and Strategy at John Cockerill**
 
 I study how markets move, from M&A in the energy sector to equity research in healthcare. I test ideas, evaluate trading systems, and build side projects.
 
-[![Visitors](https://visitor-badge.laobi.icu/badge?page_id=massiben04.massiben04)](https://github.com/massiben04) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Massi_Benachour-0A66C2?style=flat&logo=linkedin)](https://linkedin.com/in/massiben04) [![Substack](https://img.shields.io/badge/Substack-massi-FF6719?style=flat&logo=substack&logoColor=white)](https://substack.com/@mitsterr) [![Email](https://img.shields.io/badge/Email-massibenachour04@gmail.com-EA4335?style=flat&logo=gmail)](mailto:massibeanchour04@gmail.com)
+[![Visitors](https://visitor-badge.laobi.icu/badge?page_id=massiben04.massiben04)](https://github.com/massiben04) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Massi_Benachour-0A66C2?style=flat&logo=linkedin)](https://www.linkedin.com/in/massi-benachour-d/) [![Substack](https://img.shields.io/badge/Substack-massi-FF6719?style=flat&logo=substack&logoColor=white)](https://substack.com/@massi634098) [![Email](https://img.shields.io/badge/Email-massibenachour04@gmail.com-EA4335?style=flat&logo=gmail)](mailto:massibenachour04@gmail.com)
+
+</div>
 
 ## Projects
 
